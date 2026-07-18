@@ -1777,3 +1777,31 @@ export const TRACE_AI_PATH_ANALYSIS_EMPTY_DETAIL =
 export const TRACE_AI_TOKENS_SAVED = (tokens: number | string) =>
 	`${tokens} tokens saved`;
 export const TRACE_AI_USD_SAVED = (usd: number | string) => `$${usd} saved`;
+
+// Memory (XMem)
+export const MEMORY_EYEBROW = "Resources";
+export const MEMORY_TITLE = "Memory";
+export const MEMORY_PAGE_DESCRIPTION =
+	"Memories stored in XMem for a user, as a browsable list and a connection graph.";
+export const MEMORY_USER_ID_LABEL = "User ID";
+export const MEMORY_USER_ID_PLACEHOLDER = "user id or email";
+export const MEMORY_LOAD_BUTTON = "Load";
+export const MEMORY_SEARCH_PLACEHOLDER = "Search memories...";
+export const MEMORY_CLEAR_SEARCH = "Clear";
+export const MEMORY_QUERY_REQUIRED = "Search query cannot be empty!";
+export const MEMORY_SERVICE_UNREACHABLE =
+	"Cannot connect to the XMem memory service!";
+export const MEMORY_SERVICE_ERROR = (status: number | string) =>
+	`XMem memory service returned an error (${status})`;
+export const MEMORY_TOTAL_MEMORIES = "Total Memories";
+export const MEMORY_CONNECTIONS = "Connections";
+export const MEMORY_GRAPH_TITLE = "Memory Graph";
+export const MEMORY_GRAPH_HINT = "Click a node to inspect the memory";
+export const MEMORY_LIST_TITLE = "Memories";
+export const MEMORY_SEARCH_RESULTS = (count: number) =>
+	`${count} result${count !== 1 ? "s" : ""}`;
+export const MEMORY_NO_MEMORIES = "No memories found for this user yet.";
+export const MEMORY_SCORE_LABEL = "Score";
+export const MEMORY_DOMAIN_TEMPORAL = "Temporal";
+export const MEMORY_DOMAIN_PROFILE = "Profile";
+export const MEMORY_DOMAIN_SUMMARY = "Summary";
